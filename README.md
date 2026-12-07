@@ -12,7 +12,7 @@ This repository documents my progress as I work through Machine Learning concept
 
 Each folder represents a stage of my learning journey or a tool used throughout the ML workflow. Wherever possible, concepts are reinforced through **hands-on exercises, experiments, and practical implementations** rather than theory alone.
 
-**Currently working on:** `Model Development → Imbalanced Data → Imbalanced Data Techniques`
+**Currently working on:** `Model Development → Hyperparameter Tuning`
 
 ---
 
@@ -43,9 +43,10 @@ My ML Journey
 │   │
 │   ├── Dimensionality Reduction            # Curse of dimensionality, PCA
 │   └── Model Development
-│       ├── Grid Search CV                  # Finding the best feature engineering techniques for different columns
-│       ├── ML Pipelines                    # Avoid data leakage, keep workflow reproducible
-│       └── Algorithms                      # ML algorithms implemented from scratch and with scikit-learn (Linear Regression, etc)
+│       ├── Algorithms                      # ML algorithms implemented from scratch and with scikit-learn (Linear Regression, etc)
+│       ├── Hyperparameter Tuning           # Grid Search, Randomized Search and Optuna for finding the best model settings
+│       ├── Imbalanced Data                 # Resampling, class weights, balanced ensembles and custom loss functions
+│       └── ML Pipelines                    # Avoid data leakage, keep workflow reproducible
 │
 ├── Data Visualization                      # MatPlotLib, SeaBorn, Cuflinks + Plotly practice
 ├── Datasets                                # Shared datasets (Kaggle-sourced files not tracked, see README)
@@ -82,7 +83,7 @@ My ML Journey
 | Model Development | 🔄 In Progress |
 | Model Evaluation | ⬜ Not Started |
 
-**Current focus:** `Imbalanced Data`
+**Current focus:** `Hyperparameter Tuning`
 
 ---
 
