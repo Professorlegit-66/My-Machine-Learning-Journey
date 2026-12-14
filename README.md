@@ -12,7 +12,7 @@ This repository documents my progress as I work through Machine Learning concept
 
 Each folder represents a stage of my learning journey or a tool used throughout the ML workflow. Wherever possible, concepts are reinforced through **hands-on exercises, experiments, and practical implementations** rather than theory alone.
 
-**Currently working on:** `Model Development → Hyperparameter Tuning`
+**Currently working on:** `Feature Engineering → Feature Selection`
 
 ---
 
@@ -37,9 +37,10 @@ My ML Journey
 │   ├── Data Gathering                      # APIs, web scraping, files
 │   ├── Exploratory Data Analysis (EDA)     # Univariate, bivariate, multivariate analysis
 │   ├── Feature Engineering
-│   │   ├── Feature Transformation          # Imputation, scaling, encoding
 │   │   ├── Feature Construction            # Creating new features from existing ones (splitting, combining)
-│   │   └── Feature Extraction              # PCA, LDA — deriving new features from existing ones
+│   │   ├── Feature Extraction              # PCA, LDA — deriving new features from existing ones
+│   │   ├── Feature Selection               # Filter, wrapper and embedded methods for choosing the best features
+│   │   └── Feature Transformation          # Imputation, scaling, encoding
 │   │
 │   ├── Dimensionality Reduction            # Curse of dimensionality, PCA
 │   └── Model Development
@@ -79,11 +80,11 @@ My ML Journey
 | Feature Transformation | ✅ Complete |
 | Feature Construction | ✅ Complete |
 | Feature Extraction | ✅ Complete |
-| Feature Selection | ⏸️ On Hold |
-| Model Development | 🔄 In Progress |
+| Feature Selection | 🔄 In Progress |
+| Model Development | ✅ Complete |
 | Model Evaluation | ⬜ Not Started |
 
-**Current focus:** `Hyperparameter Tuning`
+**Current focus:** `Feature Selection`
 
 ---
 
