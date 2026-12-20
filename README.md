@@ -12,7 +12,7 @@ This repository documents my progress as I work through Machine Learning concept
 
 Each folder represents a stage of my learning journey or a tool used throughout the ML workflow. Wherever possible, concepts are reinforced through **hands-on exercises, experiments, and practical implementations** rather than theory alone.
 
-**Currently working on:** `Feature Engineering → Feature Selection`
+**Currently working on:** `Model Evaluation → Classification Metrics`
 
 ---
 
@@ -35,6 +35,7 @@ My ML Journey
 │
 ├── 100 Days of ML
 │   ├── Data Gathering                      # APIs, web scraping, files
+│   ├── Dimensionality Reduction            # Curse of dimensionality, PCA
 │   ├── Exploratory Data Analysis (EDA)     # Univariate, bivariate, multivariate analysis
 │   ├── Feature Engineering
 │   │   ├── Feature Construction            # Creating new features from existing ones (splitting, combining)
@@ -42,12 +43,14 @@ My ML Journey
 │   │   ├── Feature Selection               # Filter, wrapper and embedded methods for choosing the best features
 │   │   └── Feature Transformation          # Imputation, scaling, encoding
 │   │
-│   ├── Dimensionality Reduction            # Curse of dimensionality, PCA
-│   └── Model Development
-│       ├── Algorithms                      # ML algorithms implemented from scratch and with scikit-learn (Linear Regression, etc)
-│       ├── Hyperparameter Tuning           # Grid Search, Randomized Search and Optuna for finding the best model settings
-│       ├── Imbalanced Data                 # Resampling, class weights, balanced ensembles and custom loss functions
-│       └── ML Pipelines                    # Avoid data leakage, keep workflow reproducible
+│   ├── Model Development
+│   │   ├── Algorithms                      # ML algorithms implemented from scratch and with scikit-learn (Linear Regression, etc)
+│   │   ├── Hyperparameter Tuning           # Grid Search, Randomized Search and Optuna for finding the best model settings
+│   │   ├── Imbalanced Data                 # Resampling, class weights, balanced ensembles and custom loss functions
+│   │   └── ML Pipelines                    # Avoid data leakage, keep workflow reproducible
+│   │
+│   └── Model Evaluation                    # Cross-validation, metrics, diagnostics and calibration
+│       └── Classification Metrics          # Confusion matrix, core metrics, ROC and PR curves
 │
 ├── Data Visualization                      # MatPlotLib, SeaBorn, Cuflinks + Plotly practice
 ├── Datasets                                # Shared datasets (Kaggle-sourced files not tracked, see README)
@@ -80,11 +83,11 @@ My ML Journey
 | Feature Transformation | ✅ Complete |
 | Feature Construction | ✅ Complete |
 | Feature Extraction | ✅ Complete |
-| Feature Selection | 🔄 In Progress |
+| Feature Selection | ✅ Complete |
 | Model Development | ✅ Complete |
-| Model Evaluation | ⬜ Not Started |
+| Model Evaluation | 🔄 In Progress |
 
-**Current focus:** `Feature Selection`
+**Current focus:** `Model Evaluation`
 
 ---
 
@@ -94,7 +97,7 @@ My ML Journey
   <a href="https://www.kaggle.com/talhaahmad66"> 
     <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/> 
   </a> 
-  <a href="https://linkedin.com/in/talha-ahmad-a018203b7"> 
+  <a href="https://linkedin.com/in/talhaahmad66"> 
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/> 
   </a> 
   <a href="https://leetcode.com/u/TalhaAhmad66/"> 
