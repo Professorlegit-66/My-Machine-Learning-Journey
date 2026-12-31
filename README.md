@@ -12,7 +12,7 @@ This repository documents my progress as I work through Machine Learning concept
 
 Each folder represents a stage of my learning journey or a tool used throughout the ML workflow. Wherever possible, concepts are reinforced through **hands-on exercises, experiments, and practical implementations** rather than theory alone.
 
-**Currently working on:** `Model Evaluation → Probability Calibration`
+**Currently working on:** `Model Evaluation → Clustering Evaluation`
 
 ---
 
@@ -51,6 +51,7 @@ My ML Journey
 │   │
 │   └── Model Evaluation                    # Cross-validation, metrics, diagnostics and calibration
 │       ├── Classification Metrics          # Confusion matrix, core metrics, ROC and PR curves
+│       ├── Clustering Evaluation           # Silhouette, Davies-Bouldin, Calinski-Harabasz, ARI and NMI
 │       ├── Cross Validation                # K-Fold, Stratified, Group, Time Series and nested cross-validation
 │       ├── Model Diagnostics               # Learning curves, validation curves and bias-variance tradeoff
 │       ├── Probability Calibration         # Reliability diagrams, Platt scaling, isotonic regression and Brier score
